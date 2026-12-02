@@ -44,11 +44,11 @@
       "region": [5, 22, 40, 32],
       "threshold": 0.90,
 	  "clicks": [
-		{ "x": 0,  "y": 6,  "delayAfterMs": 1000 },   
-		{ "x": 0, "y": 6, "delayAfterMs": 1000 },  
-		{ "x": 0, "y": 6, "delayAfterMs": 1000 },
-		{ "x": 0,  "y": 6,  "delayAfterMs": 1000 },
-		{ "x": 0, "y": 6, "delayAfterMs": 1000 }
+		{ "x": 0,  "y": 12,  "delayAfterMs": 1000 },   
+		{ "x": 0, "y": 12, "delayAfterMs": 1000 },  
+		{ "x": 0, "y": 12, "delayAfterMs": 1000 },
+		{ "x": 0,  "y": 12,  "delayAfterMs": 1000 },
+		{ "x": 0, "y": 12, "delayAfterMs": 1000 }
 		],
       "sigmaX": 1, "sigmaY": 1,
       "cooldownMs": 1000, "tapMs": 130,
@@ -67,11 +67,11 @@
       "region": [5, 22, 40, 32],
       "threshold": 0.90,
 	  "clicks": [
-		{ "x": 0,  "y": 6,  "delayAfterMs": 1000 },   
-		{ "x": 0, "y": 6, "delayAfterMs": 1000 },  
-		{ "x": 0, "y": 6, "delayAfterMs": 1000 },
-		{ "x": 0,  "y": 6,  "delayAfterMs": 1000 },
-		{ "x": 0, "y": 6, "delayAfterMs": 1000 }
+		{ "x": 0,  "y": 12,  "delayAfterMs": 1000 },   
+		{ "x": 0, "y": 12, "delayAfterMs": 1000 },  
+		{ "x": 0, "y": 12, "delayAfterMs": 1000 },
+		{ "x": 0,  "y": 12,  "delayAfterMs": 1000 },
+		{ "x": 0, "y": 12, "delayAfterMs": 1000 }
 		],
       "sigmaX": 1, "sigmaY": 1,
       "cooldownMs": 1000, "tapMs": 130,
@@ -89,10 +89,10 @@
       "region": [5, 22, 40, 32],
       "threshold": 0.90,
 	  "clicks": [
-		{ "x": 0,  "y": 6,  "delayAfterMs": 2000 },   
-		{ "x": 0, "y": 6, "delayAfterMs": 2000 },  
-		{ "x": 0, "y": 6, "delayAfterMs": 2000 },
-		{ "x": 0,  "y": 6,  "delayAfterMs": 2000 },
+		{ "x": 0,  "y": 12,  "delayAfterMs": 2000 },   
+		{ "x": 0, "y": 12, "delayAfterMs": 2000 },  
+		{ "x": 0, "y": 12, "delayAfterMs": 2000 },
+		{ "x": 0,  "y": 12,  "delayAfterMs": 2000 },
 		{ "x": 7, "y": 27, "delayAfterMs": 2000 }
 		],
       "sigmaX": 1, "sigmaY": 1,
@@ -111,10 +111,10 @@
       "region": [5, 22, 40, 32],
       "threshold": 0.90,
 	  "clicks": [
-		{ "x": 0,  "y": 6,  "delayAfterMs": 2000 },   
-		{ "x": 0, "y": 6, "delayAfterMs": 2000 },  
-		{ "x": 0, "y": 6, "delayAfterMs": 2000 },
-		{ "x": 0,  "y": 6,  "delayAfterMs": 2000 },
+		{ "x": 0,  "y": 12,  "delayAfterMs": 2000 },   
+		{ "x": 0, "y": 12, "delayAfterMs": 2000 },  
+		{ "x": 0, "y": 12, "delayAfterMs": 2000 },
+		{ "x": 0,  "y": 12,  "delayAfterMs": 2000 },
 		{ "x": 7, "y": 27, "delayAfterMs": 2000 }
 		],
       "sigmaX": 1, "sigmaY": 1,
@@ -197,10 +197,10 @@
       "threshold": 0.90,
 	  "clicks": [
 		{ "x": 215,  "y": 127,  "delayAfterMs": 2000 },   
-		{ "x": 0, "y": 6, "delayAfterMs": 2000 },  
-		{ "x": 0, "y": 6, "delayAfterMs": 2000 },
-		{ "x": 0,  "y": 6,  "delayAfterMs": 2000 },
-		{ "x": 0, "y": 6, "delayAfterMs": 2000 }
+		{ "x": 0, "y": 12, "delayAfterMs": 2000 },  
+		{ "x": 0, "y": 12, "delayAfterMs": 2000 },
+		{ "x": 0,  "y": 12,  "delayAfterMs": 2000 },
+		{ "x": 0, "y": 12, "delayAfterMs": 2000 }
 		],
       "sigmaX": 1, "sigmaY": 1,
       "cooldownMs": 1000, "tapMs": 130,
