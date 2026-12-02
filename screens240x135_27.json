@@ -90,6 +90,69 @@
 					  {"x": 1, "y": 14, "r": 107, "g": 141, "b": 166, "tol": 20},
 					  {"x": 22, "y": 21, "r": 254, "g": 39, "b": 62, "tol": 20}
 					]
+    },
+	
+	{
+      "name": "play",
+      "tmpl": "play.png",
+      "region": [280, 165, 300, 175],
+      "threshold": 0.90,
+	  "clicks": [
+		{ "x": 20,  "y": 6,  "delayAfterMs": 3000 },   
+		{ "x": 20, "y": 93, "delayAfterMs": 3000 },  
+		{ "x": 210, "y": 55, "delayAfterMs": 7000 },
+		{ "x": 8,  "y": 6,  "delayAfterMs": 5000 },
+		{ "x": 8,  "y": 6,  "delayAfterMs": 5000 },
+		{ "x": 220, "y": 126, "delayAfterMs": 5000 },
+		{ "x": 120, "y": 85, "delayAfterMs": 3000 },
+		{ "x": 120, "y": 85, "delayAfterMs": 3000 },
+		{ "x": 120, "y": 85, "delayAfterMs": 3000 }
+		],
+      "sigmaX": 1, "sigmaY": 1,        
+      "cooldownMs": 1000, "tapMs": 130,
+      "action": "patchCamera",
+	  "colorMode" : "color_only",
+	  "colorChecks": [
+		  {"x": 211, "y": 127, "r": 123, "g": 227, "b": 48, "tol": 20},
+		  {"x": 227, "y": 126, "r": 129, "g": 233, "b": 50, "tol": 20},
+		  {"x": 218, "y": 128, "r": 221, "g": 247, "b": 205, "tol": 20},
+		  {"x": 221, "y": 128, "r": 239, "g": 251, "b": 231, "tol": 20}
+		]
+    },
+	
+	{
+      "name": "resume",
+      "tmpl": "resume.png",
+      "region": [160, 137, 188, 165],
+      "threshold": 0.70,
+      "clickX": 170, "clickY": 110,
+      "sigmaX": 5, "sigmaY": 5,        
+      "cooldownMs": 1000, "tapMs": 130,
+	  "action": "result",
+	  "colorMode" : "color_only",
+	  "colorChecks": [
+					  {"x": 131, "y": 116, "r": 253, "g": 254, "b": 255, "tol": 20},
+					  {"x": 131, "y": 111, "r": 237, "g": 245, "b": 253, "tol": 20},
+					  {"x": 149, "y": 116, "r": 48, "g": 137, "b": 228, "tol": 20},
+					  {"x": 176, "y": 116, "r": 190, "g": 222, "b": 249, "tol": 20}
+					]
+    },
+	
+	{
+      "name": "backgame",
+      "tmpl": "backgame.png",
+      "region": [6, 2, 16, 13],
+      "threshold": 0.90,
+      "clickX": 8, "clickY": 6,
+      "sigmaX": 2, "sigmaY": 2,
+      "cooldownMs": 1000, "tapMs": 130,
+	  "colorMode" : "color_only",
+	  "colorChecks": [
+					  {"x": 6, "y": 4, "r": 184, "g": 191, "b": 199, "tol": 20},
+					  {"x": 9, "y": 9, "r": 49, "g": 65, "b": 83, "tol": 20},
+					  {"x": 6, "y": 7, "r": 189, "g": 194, "b": 201, "tol": 20},
+					  {"x": 4, "y": 9, "r": 49, "g": 65, "b": 83, "tol": 20}
+					]
     }
 	
 	
