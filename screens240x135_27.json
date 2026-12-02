@@ -1,0 +1,103 @@
+{
+  "version": 1.0,
+  "screens": [
+	
+	{
+		
+      "name": "precareer",
+      "tmpl": "precareer.png",
+      "region": [5, 22, 40, 32],
+      "threshold": 0.90,
+	  "clicks": [
+		{ "x": 1,  "y": 6,  "delayAfterMs": 1000 },   
+		{ "x": 1, "y": 6, "delayAfterMs": 1000 },  
+		{ "x": 1, "y": 6, "delayAfterMs": 1000 },
+		{ "x": 1,  "y": 6,  "delayAfterMs": 1000 },
+		{ "x": 1, "y": 6, "delayAfterMs": 1000 }
+		],
+      "sigmaX": 1, "sigmaY": 1,
+      "cooldownMs": 1000, "tapMs": 130,
+	  "colorMode" : "color_only",
+	  "colorChecks": [
+				  {"x": 1, "y": 1, "r": 11, "g": 31, "b": 49, "tol": 20},
+				  {"x": 16, "y": 20, "r": 131, "g": 147, "b": 179, "tol": 20},
+				  {"x": 35, "y": 23, "r": 48, "g": 60, "b": 86, "tol": 20}
+					]
+    },
+	
+	{
+		
+      "name": "precareer1",
+      "tmpl": "precareer1.png",
+      "region": [5, 22, 40, 32],
+      "threshold": 0.90,
+	  "clicks": [
+		{ "x": 1,  "y": 6,  "delayAfterMs": 1000 },   
+		{ "x": 1, "y": 6, "delayAfterMs": 1000 },  
+		{ "x": 1, "y": 6, "delayAfterMs": 1000 },
+		{ "x": 1,  "y": 6,  "delayAfterMs": 1000 },
+		{ "x": 1, "y": 6, "delayAfterMs": 1000 }
+		],
+      "sigmaX": 1, "sigmaY": 1,
+      "cooldownMs": 1000, "tapMs": 130,
+	  "colorMode" : "color_only",
+	  "colorChecks": [
+					  {"x": 71, "y": 25, "r": 255, "g": 255, "b": 255, "tol": 20},
+					  {"x": 33, "y": 44, "r": 0, "g": 0, "b": 0, "tol": 20},
+					  {"x": 37, "y": 48, "r": 184, "g": 184, "b": 184, "tol": 20}
+					]
+    },
+	
+	{
+      "name": "career",
+      "tmpl": "career.png",
+      "region": [5, 22, 40, 32],
+      "threshold": 0.90,
+	  "clicks": [
+		{ "x": 1,  "y": 6,  "delayAfterMs": 2000 },   
+		{ "x": 1, "y": 6, "delayAfterMs": 2000 },  
+		{ "x": 1, "y": 6, "delayAfterMs": 2000 },
+		{ "x": 1,  "y": 6,  "delayAfterMs": 2000 },
+		{ "x": 7, "y": 27, "delayAfterMs": 2000 }
+		],
+      "sigmaX": 1, "sigmaY": 1,
+      "cooldownMs": 1000, "tapMs": 130,
+	  "colorMode" : "color_only",
+	  "colorChecks": [
+					  {"x": 1, "y": 15, "r": 103, "g": 140, "b": 162, "tol": 20},
+					  {"x": 18, "y": 21, "r": 255, "g": 249, "b": 249, "tol": 20},
+					  {"x": 28, "y": 20, "r": 242, "g": 37, "b": 58, "tol": 20}
+					]
+    },
+	
+	{
+      "name": "playnow",
+      "tmpl": "playnow.png",
+      "region": [5, 22, 40, 32],
+      "threshold": 0.90,
+	  "clicks": [
+		{ "x": 1,  "y": 6,  "delayAfterMs": 2000 },   
+		{ "x": 1, "y": 6, "delayAfterMs": 2000 },  
+		{ "x": 1, "y": 6, "delayAfterMs": 2000 },
+		{ "x": 1,  "y": 6,  "delayAfterMs": 2000 },
+		{ "x": 7, "y": 27, "delayAfterMs": 2000 }
+		],
+      "sigmaX": 1, "sigmaY": 1,
+      "cooldownMs": 1000, "tapMs": 130,
+	  "colorMode" : "color_only",
+	  "colorChecks": [
+					  {"x": 10, "y": 25, "r": 255, "g": 242, "b": 243, "tol": 20},
+					  {"x": 1, "y": 14, "r": 107, "g": 141, "b": 166, "tol": 20},
+					  {"x": 22, "y": 21, "r": 254, "g": 39, "b": 62, "tol": 20}
+					]
+    }
+	
+	
+	
+	
+  ],
+  "templates": 
+  [
+    
+  ]
+}
