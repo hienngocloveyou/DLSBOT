@@ -3,6 +3,41 @@
   "screens": [
 	
 	{
+      "name": "welcome",
+      "tmpl": "welcome.png",
+      "region": [5, 22, 40, 32],
+      "threshold": 0.90,
+	  "clickX": 120, "clickY": 100,
+      "sigmaX": 1, "sigmaY": 1,
+      "cooldownMs": 1000, "tapMs": 130,
+	  "colorMode" : "color_only",
+	  "colorChecks": [
+					  {"x": 67, "y": 21, "r": 255, "g": 255, "b": 255, "tol": 20},
+					  {"x": 75, "y": 22, "r": 255, "g": 255, "b": 255, "tol": 20},
+					  {"x": 83, "y": 22, "r": 255, "g": 255, "b": 255, "tol": 20},
+					  {"x": 90, "y": 22, "r": 255, "g": 255, "b": 255, "tol": 20},
+					  {"x": 115, "y": 101, "r": 140, "g": 239, "b": 59, "tol": 20}
+					]
+    },
+	
+	{
+      "name": "ssp",
+      "tmpl": "ssp.png",
+      "region": [5, 22, 40, 32],
+      "threshold": 0.90,
+	  "clickX": 230, "clickY": 110,
+      "sigmaX": 1, "sigmaY": 1,
+      "cooldownMs": 1000, "tapMs": 130,
+	  "colorMode" : "color_only",
+	  "colorChecks": [
+					  {"x": 230, "y": 7, "r": 254, "g": 78, "b": 78, "tol": 20},
+					  {"x": 237, "y": 14, "r": 247, "g": 12, "b": 12, "tol": 20},
+					  {"x": 233, "y": 10, "r": 255, "g": 255, "b": 255, "tol": 20}
+					]
+    },
+	
+	{
+		
 		
       "name": "precareer",
       "tmpl": "precareer.png",
@@ -153,7 +188,34 @@
 					  {"x": 6, "y": 7, "r": 189, "g": 194, "b": 201, "tol": 20},
 					  {"x": 4, "y": 9, "r": 49, "g": 65, "b": 83, "tol": 20}
 					]
+    },
+	
+	{
+      "name": "continue",
+      "tmpl": "continue.png",
+      "region": [5, 22, 40, 32],
+      "threshold": 0.90,
+	  "clicks": [
+		{ "x": 215,  "y": 127,  "delayAfterMs": 2000 },   
+		{ "x": 0, "y": 6, "delayAfterMs": 2000 },  
+		{ "x": 0, "y": 6, "delayAfterMs": 2000 },
+		{ "x": 0,  "y": 6,  "delayAfterMs": 2000 },
+		{ "x": 0, "y": 6, "delayAfterMs": 2000 }
+		],
+      "sigmaX": 1, "sigmaY": 1,
+      "cooldownMs": 1000, "tapMs": 130,
+	  "colorMode" : "color_only",
+	  "colorChecks": [
+					  {"x": 198, "y": 126, "r": 237, "g": 239, "b": 241, "tol": 20},
+					  {"x": 199, "y": 127, "r": 245, "g": 246, "b": 247, "tol": 20},
+					  {"x": 198, "y": 129, "r": 221, "g": 224, "b": 227, "tol": 20},
+					  {"x": 205, "y": 128, "r": 55, "g": 72, "b": 92, "tol": 20}
+					]
     }
+	
+	
+	
+	
 	
 	
 	
