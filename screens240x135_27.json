@@ -37,6 +37,22 @@
     },
 	
 	{
+      "name": "congrate",
+      "tmpl": "congrate.png",
+      "region": [5, 22, 40, 32],
+      "threshold": 0.90,
+	  "clickX": 177, "clickY": 30,
+      "sigmaX": 1, "sigmaY": 1,
+      "cooldownMs": 1000, "tapMs": 130,
+	  "colorMode" : "color_only",
+	  "colorChecks": [
+					  {"x": 174, "y": 27, "r": 254, "g": 78, "b": 78, "tol": 20},
+					  {"x": 180, "y": 33, "r": 248, "g": 22, "b": 22, "tol": 20},
+					  {"x": 177, "y": 30, "r": 255, "g": 255, "b": 255, "tol": 20}
+					]
+    },
+	
+	{
 		
 		
       "name": "precareer",
