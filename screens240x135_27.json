@@ -561,7 +561,22 @@
 					]	  	  
     },
 	
-	
+	{
+      "name": "dp",
+      "tmpl": "dp.png",
+      "region": [117, 95, 152, 110],
+      "threshold": 0.80,
+      "clickX": 219, "clickY": 25,
+      "sigmaX": 1, "sigmaY": 1,
+      "cooldownMs": 1000, "tapMs": 130,
+	  "colorMode" : "color_only",
+	  "colorChecks": [
+					  {"x": 216, "y": 22, "r": 254, "g": 78, "b": 78, "tol": 20},
+					  {"x": 222, "y": 28, "r": 248, "g": 22, "b": 22, "tol": 20},
+					  {"x": 219, "y": 25, "r": 255, "g": 255, "b": 255, "tol": 20},
+					  {"x": 211, "y": 26, "r": 238, "g": 38, "b": 80, "tol": 20}
+					]	  	  
+    },
 	
 	{
       "name": "career",
