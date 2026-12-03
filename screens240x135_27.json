@@ -544,6 +544,26 @@
     },
 	
 	{
+      "name": "penalty",
+      "tmpl": "penalty.png",
+      "region": [117, 95, 152, 110],
+      "threshold": 0.80,
+      "clickX": 136, "clickY": 83,
+      "sigmaX": 1, "sigmaY": 1,
+      "cooldownMs": 1000, "tapMs": 130,
+	  "colorMode" : "color_only",
+	  "colorChecks": [
+					  {"x": 85, "y": 51, "r": 239, "g": 240, "b": 243, "tol": 20},
+					  {"x": 92, "y": 53, "r": 240, "g": 241, "b": 244, "tol": 20},
+					  {"x": 98, "y": 50, "r": 187, "g": 192, "b": 204, "tol": 20},
+					  {"x": 117, "y": 53, "r": 240, "g": 241, "b": 244, "tol": 20},
+					  {"x": 123, "y": 50, "r": 213, "g": 216, "b": 223, "tol": 20}
+					]	  	  
+    },
+	
+	
+	
+	{
       "name": "career",
       "tmpl": "career.png",
       "region": [5, 22, 40, 32],
