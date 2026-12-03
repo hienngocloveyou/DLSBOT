@@ -233,6 +233,30 @@
     },
 	
 	{
+      "name": "customise1",
+      "tmpl": "customise1.png",
+      "region": [117, 95, 152, 110],
+      "threshold": 0.80,
+	  "clicks": [
+		{ "x": 210,  "y": 124,  "delayAfterMs": 3000 },
+		{ "x": 150,  "y": 40,  "delayAfterMs": 3000 },   		
+		{ "x": 7, "y": 6, "delayAfterMs": 3000 }
+		],
+      "sigmaX": 2, "sigmaY": 2,
+      "cooldownMs": 1000, "tapMs": 130,
+	  "colorMode" : "color_only",
+	  "colorChecks": [
+					  {"x": 88, "y": 86, "r": 253, "g": 253, "b": 254, "tol": 20},
+					  {"x": 93, "y": 91, "r": 172, "g": 183, "b": 205, "tol": 20},
+					  {"x": 99, "y": 88, "r": 233, "g": 236, "b": 242, "tol": 20},
+					  {"x": 103, "y": 90, "r": 255, "g": 255, "b": 255, "tol": 20},
+					  {"x": 108, "y": 86, "r": 254, "g": 254, "b": 254, "tol": 20},
+					  {"x": 116, "y": 88, "r": 255, "g": 255, "b": 255, "tol": 20}
+					]
+ 
+    },
+	
+	{
       "name": "live",
       "tmpl": "live.png",
       "region": [117, 95, 152, 110],
