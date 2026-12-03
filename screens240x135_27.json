@@ -394,6 +394,41 @@
     },
 	
 	{
+      "name": "development1",
+      "tmpl": "development1.png",
+      "region": [117, 95, 152, 110],
+      "threshold": 0.80,
+	  "clicks": [
+		{ "x": 90,  "y": 120,  "delayAfterMs": 3000 },   
+		{ "x": 96, "y": 24,  "delayAfterMs": 3000 },  
+		{ "x": 136, "y": 24, "delayAfterMs": 3000 },
+		{ "x": 67, "y": 59, "delayAfterMs": 3000 },
+		{ "x": 99, "y": 59, "delayAfterMs": 3000 },
+		{ "x": 132, "y": 59, "delayAfterMs": 3000 },
+		{ "x": 164, "y": 59, "delayAfterMs": 3000 },
+		{ "x": 67, "y": 95, "delayAfterMs": 3000 },
+		{ "x": 99, "y": 95, "delayAfterMs": 3000 },
+		{ "x": 132, "y": 95, "delayAfterMs": 3000 },
+		{ "x": 164, "y": 95, "delayAfterMs": 3000 },
+		{ "x": 116, "y": 117, "delayAfterMs": 3000 },
+		{ "x": 30, "y": 90, "delayAfterMs": 3000 },
+		{ "x": 66, "y": 115, "delayAfterMs": 3000 }
+		],
+      "sigmaX": 2, "sigmaY": 2,
+      "cooldownMs": 1000, "tapMs": 130,
+	  "colorMode" : "color_only",
+	  "colorChecks": [
+					  {"x": 78, "y": 71, "r": 255, "g": 255, "b": 255, "tol": 20},
+					  {"x": 83, "y": 72, "r": 255, "g": 255, "b": 255, "tol": 20},
+					  {"x": 87, "y": 70, "r": 251, "g": 251, "b": 253, "tol": 20},
+					  {"x": 97, "y": 71, "r": 255, "g": 255, "b": 255, "tol": 20},
+					  {"x": 107, "y": 70, "r": 255, "g": 255, "b": 255, "tol": 20},
+					  {"x": 124, "y": 69, "r": 241, "g": 243, "b": 247, "tol": 20}
+					]
+ 
+    },
+	
+	{
       "name": "boost",
       "tmpl": "boost.png",
       "region": [117, 95, 152, 110],
