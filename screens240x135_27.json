@@ -375,7 +375,7 @@
 		{ "x": 164, "y": 95, "delayAfterMs": 3000 },
 		{ "x": 116, "y": 117, "delayAfterMs": 3000 },
 		{ "x": 30, "y": 90, "delayAfterMs": 3000 },
-		{ "x": 66, "y": 115, "delayAfterMs": 3000 }
+		{ "x": 66, "y": 100, "delayAfterMs": 3000 }
 		],
       "sigmaX": 2, "sigmaY": 2,
       "cooldownMs": 1000, "tapMs": 130,
@@ -412,7 +412,7 @@
 		{ "x": 164, "y": 95, "delayAfterMs": 3000 },
 		{ "x": 116, "y": 117, "delayAfterMs": 3000 },
 		{ "x": 30, "y": 90, "delayAfterMs": 3000 },
-		{ "x": 66, "y": 115, "delayAfterMs": 3000 }
+		{ "x": 66, "y": 100, "delayAfterMs": 3000 }
 		],
       "sigmaX": 2, "sigmaY": 2,
       "cooldownMs": 1000, "tapMs": 130,
