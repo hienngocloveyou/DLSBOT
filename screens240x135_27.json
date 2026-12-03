@@ -144,6 +144,24 @@
     },
 	
 	{
+      "name": "transfermarket",
+      "tmpl": "transfermarket.png",
+      "region": [117, 95, 152, 110],
+      "threshold": 0.80,
+      "clickX": 196, "clickY": 39,
+      "sigmaX": 5, "sigmaY": 5,
+      "cooldownMs": 1000, "tapMs": 130,
+	  "colorMode" : "color_only",
+	  "colorChecks": [
+					  {"x": 193, "y": 36, "r": 253, "g": 76, "b": 76, "tol": 20},
+					  {"x": 198, "y": 41, "r": 248, "g": 24, "b": 24, "tol": 20},
+					  {"x": 196, "y": 39, "r": 255, "g": 253, "b": 253, "tol": 20},
+					  {"x": 80, "y": 85, "r": 129, "g": 233, "b": 50, "tol": 20}
+					]
+ 
+    },
+	
+	{
       "name": "stadium",
       "tmpl": "stadium.png",
       "region": [117, 95, 152, 110],
