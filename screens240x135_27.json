@@ -317,6 +317,29 @@
     },
 	
 	{
+      "name": "collection1",
+      "tmpl": "collection1.png",
+      "region": [117, 95, 152, 110],
+      "threshold": 0.80,
+	  "clicks": [
+		{ "x": 210,  "y": 124,  "delayAfterMs": 3000 },
+		{ "x": 210,  "y": 40,  "delayAfterMs": 3000 },   		
+		{ "x": 7, "y": 6, "delayAfterMs": 3000 }
+		],
+      "sigmaX": 2, "sigmaY": 2,
+      "cooldownMs": 1000, "tapMs": 130,
+	  "colorMode" : "color_only",
+	  "colorChecks": [
+					  {"x": 106, "y": 86, "r": 255, "g": 255, "b": 255, "tol": 20},
+					  {"x": 112, "y": 91, "r": 230, "g": 233, "b": 240, "tol": 20},
+					  {"x": 119, "y": 91, "r": 208, "g": 215, "b": 227, "tol": 20},
+					  {"x": 128, "y": 91, "r": 208, "g": 215, "b": 227, "tol": 20},
+					  {"x": 134, "y": 86, "r": 255, "g": 255, "b": 255, "tol": 20}
+					]
+ 
+    },
+	
+	{
       "name": "scenario",
       "tmpl": "scenario.png",
       "region": [117, 95, 152, 110],
