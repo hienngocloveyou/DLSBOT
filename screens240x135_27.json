@@ -186,6 +186,29 @@
     },
 	
 	{
+      "name": "stadium1",
+      "tmpl": "stadium1.png",
+      "region": [117, 95, 152, 110],
+      "threshold": 0.80,
+	  "clicks": [
+		{ "x": 210,  "y": 124,  "delayAfterMs": 3000 },
+		{ "x": 60,  "y": 55,  "delayAfterMs": 3000 },   		
+		{ "x": 7, "y": 6, "delayAfterMs": 3000 }
+		],
+      "sigmaX": 2, "sigmaY": 2,
+      "cooldownMs": 1000, "tapMs": 130,
+	  "colorMode" : "color_only",
+	  "colorChecks": [
+					  {"x": 128, "y": 93, "r": 255, "g": 255, "b": 255, "tol": 20},
+					  {"x": 133, "y": 91, "r": 255, "g": 255, "b": 255, "tol": 20},
+					  {"x": 138, "y": 92, "r": 255, "g": 255, "b": 255, "tol": 20},
+					  {"x": 142, "y": 94, "r": 253, "g": 253, "b": 254, "tol": 20},
+					  {"x": 152, "y": 95, "r": 246, "g": 247, "b": 250, "tol": 20}
+					]
+ 
+    },
+	
+	{
       "name": "customise",
       "tmpl": "customise.png",
       "region": [117, 95, 152, 110],
