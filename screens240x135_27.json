@@ -53,6 +53,42 @@
     },
 	
 	{
+      "name": "upgradestadium1",
+      "tmpl": "upgradestadium1.png",
+      "region": [117, 95, 152, 110],
+      "threshold": 0.80,
+	  "clickX": 120, "clickY": 100,
+      "sigmaX": 2, "sigmaY": 2,
+      "cooldownMs": 1000, "tapMs": 130,
+	  "colorMode" : "color_only",
+	  "colorChecks": [
+					  {"x": 83, "y": 34, "r": 245, "g": 246, "b": 249, "tol": 20},
+					  {"x": 94, "y": 34, "r": 240, "g": 242, "b": 246, "tol": 20},
+					  {"x": 106, "y": 99, "r": 123, "g": 227, "b": 48, "tol": 20},
+					  {"x": 113, "y": 100, "r": 246, "g": 253, "b": 242, "tol": 20}
+					]
+ 
+    },
+	
+	{
+      "name": "upgradestadium2",
+      "tmpl": "upgradestadium2.png",
+      "region": [117, 95, 152, 110],
+      "threshold": 0.80,
+	  "clickX": 90, "clickY": 85,
+      "sigmaX": 2, "sigmaY": 2,
+      "cooldownMs": 1000, "tapMs": 130,
+	  "colorMode" : "color_only",
+	  "colorChecks": [
+					  {"x": 89, "y": 84, "r": 64, "g": 83, "b": 105, "tol": 20},
+					  {"x": 130, "y": 84, "r": 142, "g": 243, "b": 52, "tol": 20},
+					  {"x": 137, "y": 89, "r": 238, "g": 251, "b": 231, "tol": 20},
+					  {"x": 84, "y": 87, "r": 210, "g": 214, "b": 219, "tol": 20}
+					]
+ 
+    },
+	
+	{
 		
 		
       "name": "precareer",
