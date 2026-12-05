@@ -711,6 +711,28 @@
     },
 	
 	{
+      "name": "career1",
+      "tmpl": "career1.png",
+      "region": [5, 22, 40, 32],
+      "threshold": 0.90,
+	  "clicks": [
+		{ "x": 0,  "y": 12,  "delayAfterMs": 2000 },   
+		{ "x": 0, "y": 12, "delayAfterMs": 2000 },  
+		{ "x": 0, "y": 12, "delayAfterMs": 2000 },
+		{ "x": 0,  "y": 12,  "delayAfterMs": 2000 },
+		{ "x": 7, "y": 27, "delayAfterMs": 2000 }
+		],
+      "sigmaX": 1, "sigmaY": 1,
+      "cooldownMs": 1000, "tapMs": 130,
+	  "colorMode" : "color_only",
+	  "colorChecks": [
+					  {"x": 1, "y": 15, "r": 103, "g": 140, "b": 162, "tol": 20},
+					  {"x": 18, "y": 21, "r": 250, "g": 165, "b": 174, "tol": 20},
+					  {"x": 28, "y": 20, "r": 255, "g": 255, "b": 255, "tol": 20}
+					]
+    },
+	
+	{
       "name": "playnow",
       "tmpl": "playnow.png",
       "region": [5, 22, 40, 32],
