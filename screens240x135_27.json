@@ -23,7 +23,7 @@
       "tmpl": "ssp.png",
       "region": [5, 22, 40, 32],
       "threshold": 0.90,
-	  "clickX": 230, "clickY": 110,
+	  "clickX": 232, "clickY": 10,
       "sigmaX": 1, "sigmaY": 1,
       "cooldownMs": 1000, "tapMs": 130,
 	  "colorMode" : "color_only",
