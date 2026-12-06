@@ -629,21 +629,38 @@
     },
 	
 	{
-      "name": "scenario1",
-      "tmpl": "scenario1.png",
+      "name": "skiplivematch",
+      "tmpl": "skiplivematch.png",
       "region": [117, 95, 152, 110],
       "threshold": 0.80,
-      "clickX": 233, "clickY": 9,
+      "clickX": 9, "clickY": 6,
       "sigmaX": 1, "sigmaY": 1,
       "cooldownMs": 1000, "tapMs": 130,
 	  "colorMode" : "color_only",
 	  "colorChecks": [
-					  {"x": 4, "y": 6, "r": 255, "g": 255, "b": 255, "tol": 20},
-					  {"x": 10, "y": 4, "r": 255, "g": 255, "b": 255, "tol": 20},
+					  {"x": 18, "y": 21, "r": 248, "g": 254, "b": 255, "tol": 20},
+					  {"x": 24, "y": 20, "r": 255, "g": 255, "b": 255, "tol": 20},
+					  {"x": 33, "y": 21, "r": 248, "g": 254, "b": 255, "tol": 20},
+					  {"x": 65, "y": 20, "r": 0, "g": 194, "b": 247, "tol": 20}
+					]	  	  
+    },
+	
+	{
+      "name": "scenario1",
+      "tmpl": "scenario1.png",
+      "region": [117, 95, 152, 110],
+      "threshold": 0.80,
+      "clickX": 232, "clickY": 6,
+      "sigmaX": 1, "sigmaY": 1,
+      "cooldownMs": 1000, "tapMs": 130,
+	  "colorMode" : "color_only",
+	  "colorChecks": [
+					  {"x": 5, "y": 4, "r": 255, "g": 255, "b": 255, "tol": 20},
+					  {"x": 8, "y": 7, "r": 253, "g": 253, "b": 253, "tol": 20},
 					  {"x": 14, "y": 6, "r": 255, "g": 255, "b": 255, "tol": 20},
-					  {"x": 22, "y": 6, "r": 255, "g": 255, "b": 255, "tol": 20},
-					  {"x": 27, "y": 5, "r": 243, "g": 244, "b": 245, "tol": 20},
-					  {"x": 32, "y": 7, "r": 202, "g": 206, "b": 210, "tol": 20}
+					  {"x": 27, "y": 5, "r": 255, "g": 255, "b": 255, "tol": 20},
+					  {"x": 229, "y": 3, "r": 254, "g": 78, "b": 78, "tol": 20},
+					  {"x": 232, "y": 6, "r": 255, "g": 252, "b": 252, "tol": 20}
 					]	  	  
     },
 	
