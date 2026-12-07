@@ -90,6 +90,27 @@
 	{
 		
 		
+      "name": "clanssp",
+      "tmpl": "clanssp.png",
+      "region": [5, 22, 40, 32],
+      "threshold": 0.90,
+	  "clicks": [
+		{ "x": 232,  "y": 11,  "delayAfterMs": 3000 },   
+		{ "x": 120, "y": 103, "delayAfterMs": 3000 }
+		],
+      "sigmaX": 1, "sigmaY": 1,
+      "cooldownMs": 1000, "tapMs": 130,
+	  "colorMode" : "color_only",
+	  "colorChecks": [
+					  {"x": 229, "y": 9, "r": 253, "g": 69, "b": 69, "tol": 20},
+					  {"x": 235, "y": 14, "r": 248, "g": 22, "b": 22, "tol": 20},
+					  {"x": 232, "y": 12, "r": 255, "g": 237, "b": 237, "tol": 20}
+					]
+    },
+	
+	{
+		
+		
       "name": "precareer",
       "tmpl": "precareer.png",
       "region": [5, 22, 40, 32],
