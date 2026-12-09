@@ -191,6 +191,23 @@
     },
 	
 	{
+      "name": "toppickdiscard",
+      "tmpl": "toppickdiscard.png",
+      "region": [117, 95, 152, 110],
+      "threshold": 0.80,
+      "clickX": 90, "clickY": 105,
+      "sigmaX": 1, "sigmaY": 1,
+      "cooldownMs": 1000, "tapMs": 130,
+	  "colorMode" : "color_only",
+	  "colorChecks": [
+					  {"x": 72, "y": 106, "r": 55, "g": 72, "b": 92, "tol": 20},
+					  {"x": 135, "y": 105, "r": 123, "g": 227, "b": 48, "tol": 20},
+					  {"x": 89, "y": 105, "r": 240, "g": 242, "b": 243, "tol": 20},
+					  {"x": 148, "y": 105, "r": 245, "g": 253, "b": 240, "tol": 20}
+					]
+
+    },
+	{
       "name": "chall",
       "tmpl": "chall.png",
       "region": [117, 95, 152, 110],
@@ -418,6 +435,28 @@
 					  {"x": 119, "y": 91, "r": 208, "g": 215, "b": 227, "tol": 20},
 					  {"x": 128, "y": 91, "r": 208, "g": 215, "b": 227, "tol": 20},
 					  {"x": 134, "y": 86, "r": 255, "g": 255, "b": 255, "tol": 20}
+					]
+ 
+    },
+	
+	{
+      "name": "collection2",
+      "tmpl": "collection2.png",
+      "region": [117, 95, 152, 110],
+      "threshold": 0.80,
+	  "clicks": [
+		{ "x": 210,  "y": 124,  "delayAfterMs": 3000 },
+		{ "x": 210,  "y": 40,  "delayAfterMs": 3000 },   		
+		{ "x": 7, "y": 6, "delayAfterMs": 3000 }
+		],
+      "sigmaX": 2, "sigmaY": 2,
+      "cooldownMs": 1000, "tapMs": 130,
+	  "colorMode" : "color_only",
+	  "colorChecks": [
+					  {"x": 109, "y": 86, "r": 255, "g": 255, "b": 255, "tol": 20},
+					  {"x": 115, "y": 91, "r": 230, "g": 233, "b": 240, "tol": 20},
+					  {"x": 125, "y": 91, "r": 208, "g": 215, "b": 227, "tol": 20},
+					  {"x": 131, "y": 86, "r": 255, "g": 255, "b": 255, "tol": 20}
 					]
  
     },
