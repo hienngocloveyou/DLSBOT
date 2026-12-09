@@ -35,6 +35,22 @@
     },
 	
 	{
+      "name": "treasure",
+      "tmpl": "treasure.png",
+      "region": [5, 22, 40, 32],
+      "threshold": 0.90,
+	  "clickX": 217, "clickY": 18,
+      "sigmaX": 1, "sigmaY": 1,
+      "cooldownMs": 1000, "tapMs": 130,
+	  "colorMode" : "color_only",
+	  "colorChecks": [
+					  {"x": 214, "y": 15, "r": 253, "g": 76, "b": 76, "tol": 20},
+					  {"x": 220, "y": 20, "r": 248, "g": 24, "b": 24, "tol": 20},
+					  {"x": 217, "y": 18, "r": 255, "g": 238, "b": 238, "tol": 20}
+					]
+    },
+	
+	{
       "name": "congrate",
       "tmpl": "congrate.png",
       "region": [5, 22, 40, 32],
