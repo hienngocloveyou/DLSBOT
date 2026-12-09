@@ -394,6 +394,23 @@
     },
 	
 	{
+      "name": "saleoff1",
+      "tmpl": "saleoff1.png",
+      "region": [117, 95, 152, 110],
+      "threshold": 0.80,
+	  "clickX": 150, "clickY": 20,
+      "sigmaX": 2, "sigmaY": 2,
+      "cooldownMs": 1000, "tapMs": 130,
+	  "colorMode" : "color_only",
+	  "colorChecks": [
+					  {"x": 148, "y": 18, "r": 253, "g": 76, "b": 76, "tol": 20},
+					  {"x": 154, "y": 23, "r": 248, "g": 24, "b": 24, "tol": 20},
+					  {"x": 151, "y": 21, "r": 255, "g": 255, "b": 255, "tol": 20}
+					]
+ 
+    },
+	
+	{
       "name": "collection",
       "tmpl": "collection.png",
       "region": [117, 95, 152, 110],
