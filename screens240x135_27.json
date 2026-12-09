@@ -740,6 +740,22 @@
     },
 	
 	{
+      "name": "skipevent1",
+      "tmpl": "skipevent1.png",
+      "region": [117, 95, 152, 110],
+      "threshold": 0.80,
+      "clickX": 223, "clickY": 16,
+      "sigmaX": 1, "sigmaY": 1,
+      "cooldownMs": 1000, "tapMs": 130,
+	  "colorMode" : "color_only",
+	  "colorChecks": [
+					  {"x": 220, "y": 13, "r": 254, "g": 78, "b": 78, "tol": 20},
+					  {"x": 226, "y": 20, "r": 247, "g": 12, "b": 12, "tol": 20},
+					  {"x": 223, "y": 17, "r": 255, "g": 242, "b": 242, "tol": 20}
+					]	  	  
+    },
+	
+	{
       "name": "skiplivematch",
       "tmpl": "skiplivematch.png",
       "region": [117, 95, 152, 110],
