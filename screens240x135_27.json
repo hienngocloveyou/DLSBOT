@@ -826,6 +826,23 @@
     },
 	
 	{
+      "name": "scenario2",
+      "tmpl": "scenario2.png",
+      "region": [117, 95, 152, 110],
+      "threshold": 0.80,
+      "clickX": 149, "clickY": 38,
+      "sigmaX": 1, "sigmaY": 1,
+      "cooldownMs": 1000, "tapMs": 130,
+	  "colorMode" : "color_only",
+	  "colorChecks": [
+					  {"x": 124, "y": 65, "r": 238, "g": 240, "b": 245, "tol": 20},
+					  {"x": 130, "y": 69, "r": 236, "g": 238, "b": 243, "tol": 20},
+					  {"x": 136, "y": 65, "r": 246, "g": 247, "b": 250, "tol": 20},
+					  {"x": 143, "y": 68, "r": 248, "g": 249, "b": 251, "tol": 20}
+					]	  	  
+    },
+	
+	{
       "name": "penalty",
       "tmpl": "penalty.png",
       "region": [117, 95, 152, 110],
