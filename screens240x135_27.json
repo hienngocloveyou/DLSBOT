@@ -1,5 +1,5 @@
 {
-  "version": 1.0,
+  "version": 1.1,
   "screens": [
 	
 	{
@@ -809,6 +809,22 @@
 					  {"x": 220, "y": 13, "r": 254, "g": 78, "b": 78, "tol": 20},
 					  {"x": 226, "y": 20, "r": 247, "g": 12, "b": 12, "tol": 20},
 					  {"x": 223, "y": 17, "r": 255, "g": 242, "b": 242, "tol": 20}
+					]	  	  
+    },
+	
+	{
+      "name": "skipevent2",
+      "tmpl": "skipevent2.png",
+      "region": [117, 95, 152, 110],
+      "threshold": 0.80,
+      "clickX": 229, "clickY": 6,
+      "sigmaX": 1, "sigmaY": 1,
+      "cooldownMs": 1000, "tapMs": 130,
+	  "colorMode" : "color_only",
+	  "colorChecks": [
+					  {"x": 226, "y": 3, "r": 254, "g": 78, "b": 78, "tol": 20},
+					  {"x": 232, "y": 9, "r": 248, "g": 22, "b": 22, "tol": 20},
+					  {"x": 229, "y": 6, "r": 255, "g": 249, "b": 249, "tol": 20}
 					]	  	  
     },
 	
