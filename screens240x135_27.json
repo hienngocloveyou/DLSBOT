@@ -1,5 +1,5 @@
 {
-  "version": 1.1,
+  "version": 1.2,
   "screens": [
 	
 	{
@@ -33,6 +33,23 @@
 					  {"x": 232, "y": 10, "r": 255, "g": 254, "b": 254, "tol": 20}
 					]
     },
+	
+	{
+      "name": "recap",
+      "tmpl": "recap.png",
+      "region": [5, 22, 40, 32],
+      "threshold": 0.90,
+	  "clickX": 187, "clickY": 25,
+      "sigmaX": 1, "sigmaY": 1,
+      "cooldownMs": 1000, "tapMs": 130,
+	  "colorMode" : "color_only",
+	  "colorChecks": [
+					  {"x": 184, "y": 23, "r": 253, "g": 76, "b": 76, "tol": 20},
+					  {"x": 190, "y": 28, "r": 248, "g": 24, "b": 24, "tol": 20},
+					  {"x": 187, "y": 25, "r": 255, "g": 247, "b": 247, "tol": 20}
+					]
+    },
+	
 	
 	{
       "name": "treasure",
